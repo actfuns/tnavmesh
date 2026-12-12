@@ -1,0 +1,2 @@
+# 统一换行符，避免 Windows/Linux 之间产生整文件"假修改"
+* text=auto eol=lf
